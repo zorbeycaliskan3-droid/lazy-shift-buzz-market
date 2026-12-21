@@ -15,6 +15,10 @@ In-game purchases and ads are simulated placeholders. No real payments or ads ar
 
 ## Run the game
 
+You can play the game in your browser here: https://zorbeycaliskan3-droid.itch.io/lazy-shift
+
+To run it from the source code:
+
 1. Install [Godot 4.5](https://godotengine.org/download) (standard version, not .NET).
 2. Clone this repository:
    ```bash
