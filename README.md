@@ -1,4 +1,4 @@
-# Lazy Shift: Buzz-Market
+# Lazy Shift
 
 A goods-sort match-3 puzzle game made with Godot 4.5. You play a bored supermarket clerk who wants to clock out early: sort the shelves, match three of a kind, and cut a few corners along the way.
 
