@@ -1,0 +1,47 @@
+; Engine configuration file.
+; Godot 4.x, GDScript only, Compatibility renderer (WebGL 2).
+
+config_version=5
+
+[application]
+
+config/name="Lazy Shift: Buzz-Market"
+config/description="A cheeky goods-sort match-3 puzzle: a lazy supermarket clerk cuts corners to finish the shift. 20 hand-crafted levels at the Buzz-Market: shutter and fridge shelves, Limited Edition bags and 4 boosters."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/bg_color=Color(0.937, 0.902, 0.824, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+GameManager="*res://scripts/game_manager.gd"
+AudioManager="*res://scripts/audio_manager.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=450
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=1
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+pointing/emulate_touch_from_mouse=false
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=2
+environment/defaults/default_clear_color=Color(0.937, 0.902, 0.824, 1)
+
+[importer_defaults]
+
+texture={
+"mipmaps/generate": true,
+"process/fix_alpha_border": true
+}

@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/shelf_unit.gd" id="1_shelf"]
+
+[node name="ShelfUnit" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 330.0
+offset_bottom = 200.0
+mouse_filter = 0
+script = ExtResource("1_shelf")

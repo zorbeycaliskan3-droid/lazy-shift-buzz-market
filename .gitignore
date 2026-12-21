@@ -1,0 +1,12 @@
+# Godot 4 cache
+.godot/
+
+# Exports and build archives
+build/
+export/
+*.zip
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
